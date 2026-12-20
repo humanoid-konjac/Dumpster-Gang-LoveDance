@@ -6,7 +6,13 @@ This mod replaces the default dance with a raccoon hand dance inspired by the vi
 
 ![Front and side views of the dance on a simplified raccoon](preview/dance.gif)
 
-The preview uses a simplified model. Your own raccoon performs the dance in the game.
+The preview uses a simplified model. The game keeps the original raccoons.
+
+## Single-player and multiplayer
+
+In single-player, press **V** and choose the dance to make your raccoon perform Love Dance.
+
+In multiplayer, each player's game loads the animation from their own computer. If only you install the mod, you'll see Love Dance whenever you or a friend picks that emote. Your friends will see the original dance in both cases. For everyone to see Love Dance, each player needs to install the mod.
 
 ## Install on Windows (Steam)
 
@@ -22,7 +28,7 @@ RaccoonGame-LoveDance_1_P.utoc
 
 Launch the game and select the dance in the **V** menu. No mod loader is required. To uninstall, close the game and move the three files above out of `Paks`. Leave `global.*` and `RaccoonGame-Windows.*` in place.
 
-If the original dance still plays, check for an extra folder inside `Paks` or another mod replacing the same dance. This package targets Steam build `27465015`. If the game stops launching after an update, remove the mod and try again. Multiplayer visibility is untested.
+If the original dance still plays, check for an extra folder inside `Paks` or another mod replacing the same dance. This package targets Steam build `27465015`. If the game stops launching after an update, remove the mod and try again.
 
 ## Use the motion on another character
 
