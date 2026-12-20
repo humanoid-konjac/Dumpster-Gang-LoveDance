@@ -1,57 +1,52 @@
 # 《浣熊模拟器》特别爱你舞蹈 Mod
 
-把《浣熊模拟器》（Dumpster Gang）里原来的跳舞动作换成「我真的特别爱你」那段小浣熊手势舞。进游戏按 **V**，选原来的**跳舞**就能看到。菜单里的名字和图标不变，游戏里也不会加音乐。
+按 **V** 选「跳舞」，浣熊就会跟着「我真的特别爱你，为什么你会流泪」跳手势舞。Mod 替换了原来的舞蹈，菜单名称和图标不变。
 
-[下载游戏补丁](https://github.com/humanoid-konjac/Dumpster-Gang-LoveDance/releases/latest/download/LoveDance-Mod.zip) · [下载人形骨骼动画](https://github.com/humanoid-konjac/Dumpster-Gang-LoveDance/releases/latest/download/LoveDance-Motion.zip) · [English](README.en.md)
+[下载带音乐的 Mod](https://github.com/humanoid-konjac/Dumpster-Gang-LoveDance/releases/latest/download/LoveDance-Mod.zip) · [下载人形骨骼动画](https://github.com/humanoid-konjac/Dumpster-Gang-LoveDance/releases/latest/download/LoveDance-Motion.zip) · [English](README.en.md)
 
-![同一段舞蹈的正面和侧面预览](preview/dance.gif)
+![简化模型演示手势舞的正面和侧面](preview/dance.gif)
 
-预览用的是简化模型，游戏里还是原来的浣熊。
+## 安装和更新
 
-## 单人和联机时能看到什么？
+适用于 Steam Windows 版（制作时的 Build 为 `27465015`），无需 UE4SS。
 
-单人玩时，按 **V** 选「跳舞」，你的浣熊就会跳这段手势舞。
-
-联机时，游戏从各自的电脑上读取舞蹈动画。假如只有你装了 Mod，无论谁选「跳舞」，你看到的都是手势舞，朋友看到的都是原版舞蹈。想一起看到手势舞，每个人都要装一份。
-
-## 安装到 Steam Windows 版
-
-1. 退出游戏，解压上面的 `LoveDance-Mod.zip`。只想玩的话，下载这一个压缩包就够了。
-2. 在 Steam 库里右键《浣熊模拟器》，选「管理」里的「浏览本地文件」。
-3. 依次打开 `RaccoonGame`、`Content`、`Paks`，把解压出来的三个文件都放进去，和 `RaccoonGame-Windows.pak` 放在同一层。
+1. 退出游戏，解压 `LoveDance-Mod.zip`。
+2. 在 Steam 库里右键《浣熊模拟器》，选择「管理」里的「浏览本地文件」。
+3. 打开 `RaccoonGame/Content/Paks`，把下面三个文件放在 `RaccoonGame-Windows.pak` 旁边。更新时覆盖同名文件。
 
 ```text
-RaccoonGame/Content/Paks/
-    RaccoonGame-LoveDance_1_P.pak
-    RaccoonGame-LoveDance_1_P.ucas
-    RaccoonGame-LoveDance_1_P.utoc
+RaccoonGame-LoveDance_1_P.pak
+RaccoonGame-LoveDance_1_P.ucas
+RaccoonGame-LoveDance_1_P.utoc
 ```
 
-启动游戏，按 **V** 选跳舞。无需安装 UE4SS。想换回原来的舞蹈，退出游戏后把上面这三个文件移出 `Paks` 即可。请保留游戏自带的 `RaccoonGame-Windows.*` 和 `global.*` 文件。
+卸载时退出游戏，移走这三个文件。如果进游戏后仍是原来的舞蹈，检查文件是否多套了一层文件夹，或有其他 Mod 替换了同一个动作。
 
-## 没看到新舞蹈？
+## 单人和联机
 
-先看三个文件有没有多套一层文件夹。解压到 `Paks/LoveDance-Mod/` 的话，把里面的文件移到 `Paks/`。如果还装了别的跳舞替换包，先把它移出去再试。
+单人玩时，开始跳舞就会响起音乐，停跳时音乐也停。动作每 5.13 秒重复一次，视频里的 18.86 秒配乐播完才从头循环。
 
-制作时用的是 Steam Build `27465015`。游戏更新后如果启动异常，先移出这三个文件再启动。
+联机时，谁先跳都能放音乐。队友中途加入，音乐照常往下播，不会从头放或叠音。最后一只浣熊停下时，音乐才停。
 
-## 让自己的角色跳这段舞
+每台电脑各自加载动作和音乐。如果只有你装了 Mod，你也能看到队友跳手势舞。队友看到的仍是原版舞蹈，也听不到这段配乐。
 
-[人形动画包](https://github.com/humanoid-konjac/Dumpster-Gang-LoveDance/releases/latest/download/LoveDance-Motion.zip)里有一套独立的 22 关节人形骨架，没装游戏也能用。和预览里的浣熊相比，人形版按人的手脚比例调过动作，没有尾巴和单独的手指关节。
+## 动作和音乐是怎么做的
 
-| 文件 | 适合怎么用 |
-| --- | --- |
-| [LoveDance.glb](motion/LoveDance.glb) | 带简易人形模型、蒙皮和动画。用 Blender 的 glTF 2.0 导入器打开，播放 `LoveDance`。单位为米。 |
-| [LoveDance.bvh](motion/LoveDance.bvh) | 只含骨架和动作。导入 Blender 时把缩放设为 `0.01`，把厘米换成米。源文件以 Y 轴向上，角色面朝 +Z。 |
+先对照视频标出手脚的位置和前后距离，再用反向运动学（IK）算出肘膝的弯曲角度。侧转时让肩膀比胯转得更多，头颈也往上、往前移了一点，给下巴留出空间。
 
-一轮有 154 帧，按 30 帧每秒播放，约 5.13 秒。BVH 从第 1 帧开始导入时，循环范围设为 1 到 154。GLB 在第 155 帧补了与首帧相同的姿势，供播放器插值。如果转成逐帧循环的序列，去掉最后这个重复帧。
+游戏用 Unreal Engine 的动画蒙太奇（Anim Montage）循环播放动作。动画通知状态（AnimNotifyState）在本机记录有多少只浣熊正在跳舞。第一只起舞时启动播放器，人数归零时关闭。所有浣熊共用这一份音乐。
 
-移植时先对齐两套骨架的 T 姿势，让 `Hips` 对应角色的骨盆，保留它的位移。再匹配躯干、头颈和四肢，尤其留意左右手。动作里有交叉绕手和单脚支撑，角色的臂长或腿长差别较大时，可以在这两处微调手腕和脚底的位置。
+## 把舞蹈用到其他角色上
 
-改过 BVH 后，在仓库根目录运行 `python tools/export_glb.py` 可以重新生成 GLB。脚本使用 Python 3.10 以上版本的标准库，按本仓库的骨架名称和 ZXY 旋转顺序读取文件，会覆盖 `motion/LoveDance.glb`。
+[人形动画包](https://github.com/humanoid-konjac/Dumpster-Gang-LoveDance/releases/latest/download/LoveDance-Motion.zip)含独立的 22 关节骨架和动作，无需安装游戏。
 
-## 使用许可
+* [LoveDance.glb](motion/LoveDance.glb) 带蒙皮和简易人形模型。用 Blender 的 glTF 2.0 导入器打开，播放 `LoveDance`。
+* [LoveDance.bvh](motion/LoveDance.bvh) 只含骨架和动作，Y 轴向上，朝向 +Z。导入 Blender 时把缩放设为 `0.01`，将厘米换成米。
 
-本项目自制的动画、简易模型和导出脚本采用 [MIT 许可](LICENSE)。可以修改、移植到其他游戏或用于商业项目，分发时请保留版权和许可声明。
+按 30 fps 播放 154 帧。GLB 末尾多一帧首帧姿势，供循环插值。移植时先对齐两套骨架的 T 姿势，把 `Hips` 映射到骨盆并保留位移，再检查绕手和单脚站立时的位置。
 
-这是玩家制作的非官方 Mod。游戏及其原有素材归各自权利人所有。仓库不包含原游戏的角色模型、骨架文件、参考视频或歌曲。
+修改 BVH 后，在仓库根目录用 Python 3.10 或更高版本运行 `python tools/export_glb.py`，即可重新生成并覆盖 GLB。脚本沿用原有的关节名称和 ZXY 旋转顺序。
+
+## 许可
+
+自制动画、预览模型和导出脚本采用 [MIT 许可](LICENSE)，可修改和商用，分发时请保留版权及许可声明。游戏素材和配乐的权利归各自权利人所有，不在 MIT 许可范围内。
