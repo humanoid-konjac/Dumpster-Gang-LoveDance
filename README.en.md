@@ -22,6 +22,16 @@ RaccoonGame-LoveDance_1_P.utoc
 
 To uninstall, close the game and remove those three files. If you still see the original dance, check for an extra folder inside `Paks` or another mod replacing the same emote.
 
+## Optional skin · Rocket Raccoon V12
+
+![Rocket Raccoon V12 performing LoveDance](preview/Atelier-v12-dance.gif)
+
+This offline render pairs the Atelier V12 model with the LoveDance motion. You can skip the skin and still use the dance.
+
+Close the game. Download all three files (`.pak`, `.ucas`, `.utoc`) from the [Atelier V12 folder](skins/Atelier-v12) and place them in `RaccoonGame/Content/Paks` without renaming them. Select Atelier in the skin menu, then press **V** and choose Dance.
+
+The skin replaces the gray raccoon mesh and some game Blueprints. Other mods that change the same assets may conflict. To keep the dance, remove only the three `RaccoonGame-Atelier_Standalone_P` files when uninstalling the skin.
+
 ## Single-player and multiplayer
 
 In solo play, the music starts and stops with your dance. The moves repeat every 5.13 seconds. The full 18.86-second clip plays before the music loops.
@@ -50,3 +60,5 @@ After editing the BVH, run `python tools/export_glb.py` from the repository root
 ## License
 
 The [MIT License](LICENSE) covers the original motion, preview models and export script. You can modify them and use them commercially. Keep the copyright and permission notice when redistributing them. The game assets and music belong to their respective owners and fall outside this license.
+
+The Atelier skin and character design are excluded from the MIT license. Rights remain with their respective owners.

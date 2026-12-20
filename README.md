@@ -22,6 +22,16 @@ RaccoonGame-LoveDance_1_P.utoc
 
 卸载时退出游戏，移走这三个文件。如果进游戏后仍是原来的舞蹈，检查文件是否多套了一层文件夹，或有其他 Mod 替换了同一个动作。
 
+## 可选皮肤 · 火箭浣熊 V12
+
+![火箭浣熊 V12 跳特别爱你](preview/Atelier-v12-dance.gif)
+
+上图用 Atelier V12 模型和 LoveDance 动作离线渲染。只想跳舞的话，可以跳过皮肤安装。
+
+退出游戏，打开 [Atelier V12 目录](skins/Atelier-v12)，分别下载三个文件（`.pak`、`.ucas`、`.utoc`），保留原名放入 `RaccoonGame/Content/Paks`。启动游戏后在皮肤菜单选择 Atelier，再按 **V** 选「跳舞」。
+
+皮肤会替换灰色浣熊网格和部分游戏蓝图，可能与修改相同资源的 Mod 冲突。卸载皮肤时只移走三个 `RaccoonGame-Atelier_Standalone_P` 文件，保留 LoveDance 文件即可继续跳舞。
+
 ## 单人和联机
 
 单人玩时，开始跳舞就会响起音乐，停跳时音乐也停。动作每 5.13 秒重复一次，视频里的 18.86 秒配乐播完才从头循环。
@@ -50,3 +60,5 @@ RaccoonGame-LoveDance_1_P.utoc
 ## 许可
 
 自制动画、预览模型和导出脚本采用 [MIT 许可](LICENSE)，可修改和商用，分发时请保留版权及许可声明。游戏素材和配乐的权利归各自权利人所有，不在 MIT 许可范围内。
+
+Atelier 皮肤及其角色设计不在上述 MIT 许可范围内，相关权利归各自权利人所有。
